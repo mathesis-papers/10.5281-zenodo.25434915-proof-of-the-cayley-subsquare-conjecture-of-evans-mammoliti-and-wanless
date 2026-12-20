@@ -5,13 +5,15 @@
 We prove Conjecture 4.1 of Evans, Mammoliti and Wanless (arXiv:1911.05912v2, §4, p. 9) by applying Olson's product bound to the missing symbols in a finite subgroup. In the Cayley table of any group, a finite rectangle with exactly m symbols, more than m/2 rows and more than 2m/3 columns lies in a unique Latin subsquare of order m. For a family of rectangles satisfying these bounds in either orientation relative to the total number of symbols, each rectangle already contains all the symbols.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25434916](https://doi.org/10.5281/zenodo.25434916)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25434915](https://doi.org/10.5281/zenodo.25434915)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [evans-mammoliti-wanless-2021-cayley-subsquares](https://mathesis-omega-research.apps.chrono-ai.fun/papers/evans-mammoliti-wanless-2021-cayley-subsquares?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Proof of the Cayley subsquare conjecture of Evans, Mammoliti and Wanless. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/evans-mammoliti-wanless-2021-cayley-subsquares?version=1
+Haobo Ma, Wenlin Zhang (2026). Proof of the Cayley subsquare conjecture of Evans, Mammoliti and Wanless. Mathesis, version 1. https://doi.org/10.5281/zenodo.25434916
 
 ## Statement progress
 
