@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 61256,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "9510a0f35a43ff7601abb1cc8aeded74c171153738ae11e94dcc068cdc7acd57",
+      "sha256": "9510a0f35a43ff7601abb1cc8aeded74c171153738ae11e94dcc068cdc7acd57"
+    },
+    "source": {
+      "bytes": 5160,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "2f7d8f4a67d5fe52e52d1dfc0985281b15975879aea1d0068433bec94722fc89",
+      "sha256": "2f7d8f4a67d5fe52e52d1dfc0985281b15975879aea1d0068433bec94722fc89"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove Conjecture 4.1 of Evans, Mammoliti and Wanless (arXiv:1911.05912v2, §4, p. 9) by applying Olson's product bound to the missing symbols in a finite subgroup. In the Cayley table of any group, a finite rectangle with exactly m symbols, more than m/2 rows and more than 2m/3 columns lies in a unique Latin subsquare of order m. For a family of rectangles satisfying these bounds in either orientation relative to the total number of symbols, each rectangle already contains all the symbols.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "950e9e8b5ba2773e375b9afedd83f80ff2d51e2c",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/950e9e8b5ba2773e375b9afedd83f80ff2d51e2c/D5/S3/Combinatorics/CayleyTables/EvansMammolitiWanless.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 61256,
+      "sha256": "9510a0f35a43ff7601abb1cc8aeded74c171153738ae11e94dcc068cdc7acd57",
+      "url": "/api/v1/collected-papers/evans-mammoliti-wanless-2021-cayley-subsquares/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T02:06:53.013714950Z",
+    "record": "evans-mammoliti-wanless-2021-cayley-subsquares",
+    "repository_name": "10.5281-zenodo.25434915-proof-of-the-cayley-subsquare-conjecture-of-evans-mammoliti-and-wanless",
+    "source": {
+      "bytes": 5160,
+      "sha256": "2f7d8f4a67d5fe52e52d1dfc0985281b15975879aea1d0068433bec94722fc89",
+      "url": "/api/v1/collected-papers/evans-mammoliti-wanless-2021-cayley-subsquares/files/source?version=1"
+    },
+    "title": "Proof of the Cayley subsquare conjecture of Evans, Mammoliti and Wanless",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T02:06:53.013714950Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "evans-mammoliti-wanless-2021-cayley-subsquares"
+  }
+}

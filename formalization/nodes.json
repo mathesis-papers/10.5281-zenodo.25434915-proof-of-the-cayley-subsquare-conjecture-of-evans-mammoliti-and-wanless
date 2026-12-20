@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:evans-mammoliti-wanless-2021-cayley-subsquares:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "950e9e8b5ba2773e375b9afedd83f80ff2d51e2c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/950e9e8b5ba2773e375b9afedd83f80ff2d51e2c/D5/S3/Combinatorics/CayleyTables/EvansMammolitiWanless.lean"
+      },
+      "lineage": "collected:evans-mammoliti-wanless-2021-cayley-subsquares:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "evans-mammoliti-wanless-2021-cayley-subsquares",
+      "scope": "in_scope",
+      "statement": "Let $X,Y$ be finite nonempty subsets of any group $G$, and put $m=|XY|$.\nIf $|X|>m/2$ and $|Y|>2m/3$, then\n\\[\n H=X^{-1}X=YY^{-1}\n\\]\nis a subgroup of order $m$. For any $x\\in X$ and $y\\in Y$, the unique\nsubsquare of order $m$ containing $X\\times Y$ has rows $xH$, columns\n$Hy$ and symbols $xHy=XY$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Cayley subsquare conjecture of Evans, Mammoliti and Wanless",
+      "toolchain": null,
+      "version": 1,
+      "work": "evans-mammoliti-wanless-2021-cayley-subsquares"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:evans-mammoliti-wanless-2021-cayley-subsquares:1:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "950e9e8b5ba2773e375b9afedd83f80ff2d51e2c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/950e9e8b5ba2773e375b9afedd83f80ff2d51e2c/D5/S3/Combinatorics/CayleyTables/EvansMammolitiWanless.lean"
+      },
+      "lineage": "collected:evans-mammoliti-wanless-2021-cayley-subsquares:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "evans-mammoliti-wanless-2021-cayley-subsquares",
+      "scope": "in_scope",
+      "statement": "Let $P,Q$ be nonempty subsets of a finite group, with $1\\in Q$ and\n$K=\\langle Q\\rangle$. Either $PQ=PK$ or $|PQ|\\geq |P|+|Q|/2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Cayley subsquare conjecture of Evans, Mammoliti and Wanless",
+      "toolchain": null,
+      "version": 1,
+      "work": "evans-mammoliti-wanless-2021-cayley-subsquares"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:evans-mammoliti-wanless-2021-cayley-subsquares:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "950e9e8b5ba2773e375b9afedd83f80ff2d51e2c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/950e9e8b5ba2773e375b9afedd83f80ff2d51e2c/D5/S3/Combinatorics/CayleyTables/EvansMammolitiWanless.lean"
+      },
+      "lineage": "collected:evans-mammoliti-wanless-2021-cayley-subsquares:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "evans-mammoliti-wanless-2021-cayley-subsquares",
+      "scope": "in_scope",
+      "statement": "Let $0\\leq s\\leq t\\leq1$. The following guarantee holds for all group tables if and only if\n$s>1/2$ and $t>2/3$. Every nonempty finite\nrectangle with $m$ symbols whose shorter and longer sides have lengths\nat least $sm$ and $tm$, respectively, extends to a subsquare of order $m$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Cayley subsquare conjecture of Evans, Mammoliti and Wanless",
+      "toolchain": null,
+      "version": 1,
+      "work": "evans-mammoliti-wanless-2021-cayley-subsquares"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:evans-mammoliti-wanless-2021-cayley-subsquares:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "950e9e8b5ba2773e375b9afedd83f80ff2d51e2c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/950e9e8b5ba2773e375b9afedd83f80ff2d51e2c/D5/S3/Combinatorics/CayleyTables/EvansMammolitiWanless.lean"
+      },
+      "lineage": "collected:evans-mammoliti-wanless-2021-cayley-subsquares:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "evans-mammoliti-wanless-2021-cayley-subsquares",
+      "scope": "in_scope",
+      "statement": "Let $Z$ be the union of the symbol sets of a nonempty family of finite\nrectangles in a group table, with $0<m=|Z|<\\infty$. Suppose each\nrectangle has shorter side greater than $m/2$ and longer side greater\nthan $2m/3$. Then each rectangle already contains every symbol in $Z$\nand extends uniquely to a subsquare on $Z$. Two such extensions coincide\nif they share a row or a column.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Cayley subsquare conjecture of Evans, Mammoliti and Wanless",
+      "toolchain": null,
+      "version": 1,
+      "work": "evans-mammoliti-wanless-2021-cayley-subsquares"
+    }
+  ]
+}
